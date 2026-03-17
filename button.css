@@ -1,0 +1,15 @@
+.btn-blue {
+  background-color: #1EDD88; /* Couleur "Fashion" */
+  color: white;
+  padding: 16px 36px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: opacity 0.3s ease;
+  display: inline-block;
+}
+
+.btn-blue:hover {
+  opacity: 0.8;
+  color: white;
+}

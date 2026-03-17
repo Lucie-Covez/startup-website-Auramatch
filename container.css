@@ -1,0 +1,14 @@
+.container {
+  width: 900px;
+  margin: 0 auto;
+}
+
+.text-center {
+  text-align: center;
+  margin: 40px 0;
+}
+
+/* Responsive container */
+@media (max-width: 960px) { .container { width: 700px; } }
+@media (max-width: 720px) { .container { width: 500px; } }
+@media (max-width: 540px) { .container { width: 300px; } }
